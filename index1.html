@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Company HR Portal</title>
+    <link rel="icon" href="./image2.png.png">
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: Arial, sans-serif;
+            background-color: white;
+
+        }
+
+        header,
+        footer {
+            background-color: #395c60;
+            color: aliceblue;
+            text-align: center;
+            padding: 4px;
+        }
+
+        .navitem {
+
+            display: inline;
+            padding: 15px;
+
+        }
+
+        .navitem a {
+            text-decoration: none;
+            color: rgb(226, 240, 253);
+
+        }
+
+        .registerform {
+            width: max-content;
+            margin-left: auto;
+            margin-right: auto;
+
+        }
+
+        .employeetable{
+            text-align: center;
+
+        }
+
+        table{
+            margin-right: auto;
+            margin-left: auto;
+            width: 100%;
+            border-collapse: collapse;
+
+        }
+
+          th,td{
+            border: 1px solid #9fb8bb;
+            padding: 8px;
+
+
+          }
+
+          .contactus{
+             text-align: center;
+          }
+
+    </style>
+</head>
+
+
+<body>
+    <header>
+        <h1>Welcome to Company HR Portal</h1>
+        <nav>
+            <ul>
+                <li class="navitem"><a href="#employee- registration ">Employee Registration</a></li>
+                <li class="navitem"><a href="#employee-directory">Employee Directory</a></li>
+                <li class="navitem"><a href="#contact-us">Contact Us</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <img src="/image.png.jpg" alt="HR Portal Logo" width="100%" height="">
+
+
+    <section id="employee-regisration" class="registerform">
+        <h2>Employee Registration</h2>
+        <p>Fill the below form register as <em>employee.</em></p>
+        <form action="">
+            <label for="name">Name:</label>
+            <input type="text" id="name"><br><br>
+            <label for="email">Email:</label>
+            <input type="email" id="email"><br><br>
+            <label for="password">Password:</label>
+            <input type="password" id="password"><br><br>
+            <label for="age">Age</label>
+            <input type="number" id="age"><br><br>
+            <label for="role">Select role:</label>
+            <select id="role">
+                <option>Software Engineer</option>
+                <option>Product Manager</option>
+                <option>Designer</option>
+                <option>HR representative</option>
+            </select> <br><br>
+            <label for="joiningdate">Select joining date:</label>
+            <input type="date" id="joiningdate"><br><br>
+            <input type="submit" value="Submit">
+        </form>
+    </section>
+
+
+    <section id="employee-directory" class="employeetable">
+        <h2>Employee Directory</h2>
+        <p>List of all registered employees. <em>employee</em></p>
+        <table >
+            <tr>
+                <th>Employee ID</th>
+                <th>Employee Name</th>
+                <th>Employee Role</th>
+            </tr>
+
+            <tr>
+                <td>231</td>
+                <td>Abhishek</td>
+                <td>Full Stack Developer</td>
+            </tr>
+
+            <tr>
+                <td>232</td>
+                <td>Devansh</td>
+                <td>Data Analytics</td>
+            </tr>
+
+            <tr>
+                <td>233</td>
+                <td>Harshit</td>
+                <td>Mern Stack Developer</td>
+            </tr>
+
+            <tr>
+                <td>234</td>
+                <td>Ansh</td>
+                <td>Business Analytics</td>
+            </tr>
+
+            <tr>
+                <td>235</td>
+                <td>Anshul</td>
+                <td>Data scientist</td>
+            </tr>
+
+
+            <tr>
+                <td>236</td>
+                <td>Aryan</td>
+                <td>.Net Developer</td>
+            </tr>
+
+
+
+            <tr>
+                <td>237</td>
+                <td>Amit </td>
+                <td>Account Manager</td>
+            </tr>
+
+            <tr>
+                <td>238</td>
+                <td>Arpit</td>
+                <td>HR Manager</td>
+            </tr>
+
+        </table>
+    </section>
+
+
+    <section id="contact-us" class="contactus">
+        <h2>Contact-Us</h2>
+        <p>You can contact us at company@official.com</p>
+        <p>Office timings : 9:00 AM - 5:00 PM</p>
+        <iframe
+            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3503.676837586044!2d77.31355250000001!3d28.579465299999992!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x390ce5001bb307b7%3A0x762f85a7820205e1!2sDUCAT%20-%20Noida%20Sector-16%20(%20A52%20Campus%20)!5e0!3m2!1sen!2sin!4v1754219104064!5m2!1sen!2sin"
+            width="400" height="300" style="border:0;" allowfullscreen="" loading="lazy"
+            referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Company Name</p>
+    </footer>
+
+</body>
+
+</html>
